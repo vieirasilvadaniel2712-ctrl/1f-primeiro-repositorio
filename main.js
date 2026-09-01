@@ -1,8 +1,8 @@
-onst botoes = document.querySelectorALL(''button");
+const botoes = document.querySelectorALL(''button");
 
-    botoes.for Each(function (botao) {
+    botoes.forEach(function (botao) {
         let curtiu = false;
-        botao.addEventlistener(''click", botaoClicado);
+        botao.addEventlistener("click", botaoClicado);
             function botaoClicado() {
                 console.log("fui clicado");
                 let texto = botao.querySelector("span ");
